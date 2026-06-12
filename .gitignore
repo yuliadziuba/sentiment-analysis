@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Data & models
+data/*.csv
+storage/chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Reports
+reports/
+
+# IDE
+.vscode/
+.idea/
